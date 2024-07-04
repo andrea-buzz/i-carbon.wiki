@@ -1,1 +1,1 @@
-<section>&copy; buzz</section>
+<section><center>&copy; buzz</center></section>
