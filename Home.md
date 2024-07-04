@@ -4,7 +4,7 @@ Esempi di formattazione Markdown
 ## A second-level heading
 ### A third-level heading
 
-# Here is a simple flow chart:
+### Here is a simple flow chart:
 
 ```mermaid
 graph TD;
