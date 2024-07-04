@@ -2,6 +2,7 @@
 * due
 * tre
 * quattro
+* cinque
 * dieci
 * cento
-* mille
+* passi
